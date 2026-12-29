@@ -18,9 +18,6 @@ A responsive Student Registration Form built with HTML, CSS, and JavaScript to p
 * `style.css` — Styling and responsive layout
 * `script.js` — Validation and password-matching logic
 
-## Getting Started
-1. Clone or download the repository.
-2. Open `index.html` in your browser (or run it with a local server such as VS Code Live Server).
 
 ## Repository
 https://github.com/palaksharma2025-cpu/Created-Student-Registration-Form
